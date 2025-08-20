@@ -101,6 +101,7 @@ a{
         justify-content: center;
         background: #484872;
         margin-top: -900px;
+        transition: all .5s ease;
     }
     .mobile-menu {
         margin-top: 0;
