@@ -4,3 +4,11 @@
     box-sizing: border-box;
 
 }
+
+header {
+    width: 100vh;
+    height: 100vh;
+    background-image: url(./img/header-bg.png);
+    background-position: bottom;
+    background-size: cover;
+}
