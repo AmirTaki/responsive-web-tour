@@ -105,6 +105,7 @@ a{
     }
     .mobile-menu {
         margin-top: 0;
+        border-bottom-right-radius: 30%;
     }
     .nav-links li {
         margin: 30px auto;
