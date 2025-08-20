@@ -86,6 +86,19 @@ a{
     cursor: pointer;
     display: none;
 }
+
+/* Events */
+section {
+    width: 80%;
+    margin: 80px auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 4vmin;
+    color: #49497e;
+}
+
 /* mobile device */
 @media only screen and (max-width: 850px) {
     .menu-btn {
