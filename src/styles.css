@@ -8,6 +8,11 @@
 ul{
     list-style: none;
 }
+.active {
+    color: #fc036b;
+    text-decoration: underline;
+    font-size: bold
+}
 .navbar {
     display: flex;
     position: absolute;
