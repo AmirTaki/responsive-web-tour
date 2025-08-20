@@ -77,6 +77,14 @@ a{
     color:whitesmoke
 }
 
+
+.menu-btn {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 40px;
+    cursor: pointer;
+}
 /* mobile device */
 @media only screen and (max-width: 850px) {
     .navbar {
@@ -95,6 +103,6 @@ a{
 
     }
     .nav-links li {
-        margin: 30px auot;
+        margin: 30px auto;
     }
 }
