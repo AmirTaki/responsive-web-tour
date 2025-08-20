@@ -4,7 +4,22 @@
     box-sizing: border-box;
 
 }
+/* navbar */
+ul{
+    list-style: none;
+}
+.navbar {
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+    padding: 20px;
+    color: whitesmoke   
+}
 
+/* header */
 header {
     width: 100vw;
     height: 100vh;
@@ -49,3 +64,4 @@ a{
     border-radius: 30px;
     color:whitesmoke
 }
+
