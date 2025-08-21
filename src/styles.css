@@ -269,5 +269,9 @@ flex-direction: column;
     .col img {
         max-width: 90%;
     }
+    /* Explore */
+    .explore-content{
+        width: 100%;
+    }
 
 }
