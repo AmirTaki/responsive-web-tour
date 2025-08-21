@@ -273,5 +273,8 @@ flex-direction: column;
     .explore-content{
         width: 100%;
     }
+    .tours .col {
+        width: 100%;
+    }
 
 }
