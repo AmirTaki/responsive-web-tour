@@ -200,6 +200,10 @@ flex-direction: column;
     color: #484872;
 }
 
+.content-col .line {
+    margin-left: -1px;
+}
+
 
 
 
