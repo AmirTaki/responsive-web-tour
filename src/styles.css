@@ -101,10 +101,14 @@ section {
 .row {
     display: flex;
     align-items: center;
-
     width: 100%;
     justify-content: space-between;
+}
 
+.row .col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 .row .col img {
     width: 80%;
