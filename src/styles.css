@@ -287,3 +287,9 @@ flex-direction: column;
         padding: 10px;
     }
 }
+
+
+/* Animations */
+img {
+    transition: transform .3s ease ;
+}
