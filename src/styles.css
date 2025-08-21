@@ -204,7 +204,14 @@ flex-direction: column;
     margin-left: -1px;
 }
 
+.content-col p {
+    padding: 0;
+    margin: 30px auto ;
+}
 
+.content-col .ctn {
+    margin-left: -100px;
+}
 
 
 /* mobile device */
