@@ -263,5 +263,8 @@ flex-direction: column;
     .row {
         flex-direction: column;
     }
+    .col img {
+        max-width: 90%;
+    }
 
 }
