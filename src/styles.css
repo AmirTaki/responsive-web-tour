@@ -195,6 +195,11 @@ flex-direction: column;
 }
 
 
+.content-col h1 {
+    font-size: 7vmin;
+    color: #484872;
+}
+
 
 
 
