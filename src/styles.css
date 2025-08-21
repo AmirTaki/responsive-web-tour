@@ -164,6 +164,10 @@ flex-direction: column;
     color: rgb(221, 221, 221);
 
 }
+
+.explore-content .ctn {
+    margin-top: 40px;
+}
 /* mobile device */
 @media only screen and (max-width: 850px) {
     .menu-btn {
