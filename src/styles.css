@@ -148,8 +148,14 @@ p{
 }
 
 .explore-content{
-    width: 50%;
+    width: 60%;
     padding: 50px;
+    color:whitesmoke
+}
+
+.explore-content h1 {
+    font-size: 7vmin;
+    margin: 50px;
 }
 /* mobile device */
 @media only screen and (max-width: 850px) {
