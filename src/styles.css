@@ -101,6 +101,13 @@ section {
 .row {
     display: flex;
     align-items: center;
+
+    width: 100%;
+    justify-content: space-between;
+
+}
+.row .col img {
+    width: 80%;
 }
 
 /* mobile device */
