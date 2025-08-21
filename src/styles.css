@@ -114,6 +114,15 @@ section {
     width: 80%;
 }
 
+.events .row{
+    margin-top: 50px;
+}
+
+h4{
+    font-size: 3vmin;
+    color: #484872;
+    margin: 20px auto;
+}
 /* mobile device */
 @media only screen and (max-width: 850px) {
     .menu-btn {
