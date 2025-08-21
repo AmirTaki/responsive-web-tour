@@ -4,6 +4,10 @@
     box-sizing: border-box;
 
 }
+
+body, html {
+    overflow-x: hidden;
+}
 /* navbar */
 ul{
     list-style: none;
@@ -130,7 +134,7 @@ p{
 }
 
 .events .ctn {
-    
+
 }
 /* mobile device */
 
