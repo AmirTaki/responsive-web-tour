@@ -136,9 +136,14 @@ p{
 .events .ctn {
     margin-top: 30px;
 }
+.explore{
+    width: 100%;
+    height: 80vh;
+    background-image: url('./img/bg2.png')
+}
+
+
 /* mobile device */
-
-
 @media only screen and (max-width: 850px) {
     .menu-btn {
         display: block
