@@ -171,6 +171,10 @@ flex-direction: column;
 .explore-content .ctn {
     margin-top: 40px;
 }
+
+.tours .image-gallery{
+    display: flex;
+}
 /* mobile device */
 @media only screen and (max-width: 850px) {
     .menu-btn {
